@@ -116,7 +116,7 @@
         </tr>
         <tr>
             <td class="label">Staatsangehörigkeit / Nationality</td>
-            <td class="value">[[ (address ? address.country : '') ?: '&nbsp;'|raw ]]</td>
+            <td class="value">[[ ((reservation1.booker ? (reservation1.booker.nationality ?? '') : '') ?: (address ? address.country : '')) ?: '&nbsp;'|raw ]]</td>
             <td class="label">Ausweisnummer / ID number</td>
             <td class="value">[[ (reservation1.booker ? reservation1.booker.IDNumber : '') ?: '&nbsp;'|raw ]]</td>
         </tr>
@@ -168,28 +168,27 @@
     <table class="guests-table">
         <thead>
         <tr>
-            <th style="width: 35%">Name / Last name</th>
-            <th style="width: 35%">Vorname / First name</th>
-            <th style="width: 30%">Geburtsdatum / Date of birth</th>
+            <th style="width: 30%">Name / Last name</th>
+            <th style="width: 30%">Vorname / First name</th>
+            <th style="width: 20%">Geburtsdatum / Date of birth</th>
+            <th style="width: 20%">Staatsangeh. / Nationality</th>
         </tr>
         </thead>
         <tbody>
+        <tr data-repeat="reservation1 ? reservation1.customers : []" data-repeat-as="guest" data-if="guest.id != (reservation1.booker ? reservation1.booker.id : 0)">
+            <td>[[ guest.lastname ?: '&nbsp;'|raw ]]</td>
+            <td>[[ guest.firstname ?: '&nbsp;'|raw ]]</td>
+            <td>[[ (guest.birthday ? guest.birthday|date('d.m.Y') : '') ?: '&nbsp;'|raw ]]</td>
+            <td>[[ (guest.nationality ?? '') ?: '&nbsp;'|raw ]]</td>
+        </tr>
         <tr>
+            <td>[[ '&nbsp;'|raw ]]</td>
             <td>[[ '&nbsp;'|raw ]]</td>
             <td>[[ '&nbsp;'|raw ]]</td>
             <td>[[ '&nbsp;'|raw ]]</td>
         </tr>
         <tr>
             <td>[[ '&nbsp;'|raw ]]</td>
-            <td>[[ '&nbsp;'|raw ]]</td>
-            <td>[[ '&nbsp;'|raw ]]</td>
-        </tr>
-        <tr>
-            <td>[[ '&nbsp;'|raw ]]</td>
-            <td>[[ '&nbsp;'|raw ]]</td>
-            <td>[[ '&nbsp;'|raw ]]</td>
-        </tr>
-        <tr>
             <td>[[ '&nbsp;'|raw ]]</td>
             <td>[[ '&nbsp;'|raw ]]</td>
             <td>[[ '&nbsp;'|raw ]]</td>
