@@ -38,7 +38,7 @@ h1 {
 </tr>
 <tr>
 <td class="first">Bemerkung:</td>
-<td>[[ customer.remarkF ]]</td>
+<td>[[ customer.remark|nl2br ]]</td>
 </tr>
 </tbody>
 </table>

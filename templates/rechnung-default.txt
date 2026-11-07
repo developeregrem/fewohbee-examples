@@ -31,7 +31,7 @@ table th,td {
 </thead>
 <tbody>
 <tr data-repeat="invoice.appartments" data-repeat-as="appartment">
-<td style="border-bottom: 1px solid #DDDDDD;"><span style="font-size: 10pt; font-family: arial, helvetica, sans-serif;">[[appartment.description]] (Personen: [[appartment.persons]])</span><br /><span style="font-size: 10pt; font-family: arial, helvetica, sans-serif;">[[appartment.startDate|date('d.m.Y')]] - [[appartment.endDate|date('d.m.Y')]]</span></td>
+<td style="border-bottom: 1px solid #DDDDDD;"><span style="font-size: 10pt; font-family: arial, helvetica, sans-serif;">[[appartment.description]] (Personen: [[appartment.persons]])</span><br /><span style="font-size: 10pt; font-family: arial, helvetica, sans-serif;">[[appartment.startDate|date('d.m.Y')]] - [[appartment.visibleEndDate|date('d.m.Y')]]</span></td>
 <td style="text-align: center; border-bottom: 1px solid #DDDDDD;">[[appartment.amount]]</td>
 <td style="text-align: right; border-bottom: 1px solid #DDDDDD;"><span style="font-size: 10pt; font-family: arial, helvetica, sans-serif;">[[appartment.priceFormated]] €</span></td>
 <td style="text-align: right; border-bottom: 1px solid #DDDDDD;">[[appartment.vat]]</td>
@@ -128,7 +128,7 @@ table th,td {
 <p><span style="font-size: 10pt; font-family: arial, helvetica, sans-serif;">Zahlbar nach Erhalt der Rechnung.</span></p>
 <p> </p>
 <p><span style="font-family: arial, helvetica, sans-serif; font-size: 10pt;"><strong>Bemerkungen</strong></span></p>
-<p><span style="font-size: 10pt; font-family: arial, helvetica, sans-serif;">[[invoice.remark]]</span></p>
+<p><span style="font-size: 10pt; font-family: arial, helvetica, sans-serif;">[[invoice.remark|nl2br]]</span></p>
 <div class="footer">
 <p style="text-align: center;"><span style="font-family: arial, helvetica, sans-serif; font-size: 10pt;">Wie hoffen, Sie hatten einen angenehmen Aufenthalt. Bitte denken Sie gerne an die Tage in unserem Haus zurück. Auf Wiedersehen!<br /><br /></span></p>
 <table style="border-collapse: collapse; width: 100%;" border="0">

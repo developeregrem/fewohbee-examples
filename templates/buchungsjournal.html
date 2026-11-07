@@ -133,7 +133,7 @@
             <td class="num">[[ entry.amountF ]] €</td>
             <td class="center">[[ entry.taxRate ? entry.taxRate.rate : '0.00' ]] %</td>
             <td>[[ entry.invoiceNumber ?: '–' ]]</td>
-            <td>[[ entry.remark ?: '–' ]]</td>
+            <td>[[ (entry.remark ?: '–')|nl2br ]]</td>
         </tr>
     </table>
 </div>
