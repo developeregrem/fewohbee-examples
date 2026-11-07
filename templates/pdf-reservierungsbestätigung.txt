@@ -10,7 +10,7 @@
 </style>
 <p><span style="font-family: arial, helvetica, sans-serif; font-size: 11pt;">Mein Hotel</span><br /><span style="font-family: arial, helvetica, sans-serif; font-size: 11pt;">Hotelstraße 1</span><br /><span style="font-family: arial, helvetica, sans-serif; font-size: 11pt;">123456 Hotelhausen</span></p>
 <p> </p>
-<p><span style="font-family: arial, helvetica, sans-serif; font-size: 11pt;">[[reservation1.booker.salutation]] [[reservation1.booker.firstname]] [[reservation1.booker.lastname]]<br />[[address.address]]<br />[[address.zip]] [[address.city]]</span></p>
+<p><span style="font-family: arial, helvetica, sans-serif; font-size: 11pt;">[[reservation1.booker.salutation|salutation_label]] [[reservation1.booker.firstname]] [[reservation1.booker.lastname]]<br />[[address.address]]<br />[[address.zip]] [[address.city]]</span></p>
 <p> </p>
 <p> </p>
 <p><span style="font-family: arial, helvetica, sans-serif; font-size: 11pt;"><strong>Reservierungsbestätigung</strong></span></p>
@@ -25,7 +25,7 @@
 </tr>
 <tr data-repeat="apartmentPositions" data-repeat-as="position">
 <td><span style="font-size: 11pt; font-family: arial, helvetica, sans-serif;">[[position.startDate|date('d.m.Y')]]</span></td>
-<td><span style="font-size: 11pt; font-family: arial, helvetica, sans-serif;">[[position.endDate|date('d.m.Y')]]</span></td>
+<td><span style="font-size: 11pt; font-family: arial, helvetica, sans-serif;">[[position.visibleEndDate|date('d.m.Y')]]</span></td>
 <td><span style="font-size: 11pt; font-family: arial, helvetica, sans-serif;">[[position.description]]</span></td>
 <td><span style="font-size: 11pt; font-family: arial, helvetica, sans-serif;">[[position.persons]]</span></td>
 <td><span style="font-size: 11pt; font-family: arial, helvetica, sans-serif;">[[position.totalPrice]] €</span></td>
@@ -34,7 +34,7 @@
 </table>
 <p style="font-family: arial, helvetica, sans-serif; font-size: 11pt;"><span data-repeat="miscPositions" data-repeat-as="position">[[position.description]]: [[position.totalPrice]] €<br /></span></p>
 <p style="font-family: arial, helvetica, sans-serif; font-size: 11pt;"><strong>Gesamt: [[totalPrice]] €<br /></strong></p>
-<p style="font-family: arial, helvetica, sans-serif; font-size: 11pt;">Sehr geehrte/r [[reservation1.booker.salutation]] [[reservation1.booker.lastname]],</p>
+<p style="font-family: arial, helvetica, sans-serif; font-size: 11pt;">Sehr geehrte/r [[reservation1.booker.salutation|salutation_label]] [[reservation1.booker.lastname]],</p>
 <p style="font-size: 11pt; font-family: arial, helvetica, sans-serif;">gerne bestätigen wir Ihnen hiermit oben genannte Zimmerreservierung.<br />Der Preis pro Zimmer / Übernachtung beinhaltet Frühstücksbüfett, Service und Mehrwertsteuer.</p>
 <p> </p>
 <p><span style="font-size: 11pt; font-family: arial, helvetica, sans-serif;">Mit freundlichen Grüßen</span></p>
