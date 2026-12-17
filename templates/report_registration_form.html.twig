@@ -134,7 +134,7 @@
             <td class="label" style="width: 18%">Anreise / Arrival</td>
             <td class="value" style="width: 32%">[[ (reservation1 ? reservation1.startDate|date('d.m.Y') : '') ?: '&nbsp;'|raw ]]</td>
             <td class="label" style="width: 18%">Abreise / Departure</td>
-            <td class="value" style="width: 32%">[[ (reservation1 ? reservation1.endDate|date('d.m.Y') : '') ?: '&nbsp;'|raw ]]</td>
+            <td class="value" style="width: 32%">[[ (reservation1 ? reservation1.visibleEndDate|date('d.m.Y') : '') ?: '&nbsp;'|raw ]]</td>
         </tr>
     </table>
 

@@ -4,7 +4,7 @@
 </head>
 <body>
 <p><span style="font-family: arial, helvetica, sans-serif; font-size: 10pt;">Sehr geehrte/r [[reservation1.booker.salutation|salutation_label]] [[reservation1.booker.lastname]],</span></p>
-<p><span style="font-family: arial, helvetica, sans-serif; font-size: 10pt;">wir freuen uns auf Ihren Besuch vom [[reservation1.startDate|date('d.m.Y')]] bis [[reservation1.endDate|date('d.m.Y')]]. Damit Ihre Anreise schnell geht, können Sie schon jetzt online einchecken: Teilen Sie uns Ihre voraussichtliche Anreisezeit und die Angaben für den Meldeschein mit.</span></p>
+<p><span style="font-family: arial, helvetica, sans-serif; font-size: 10pt;">wir freuen uns auf Ihren Besuch vom [[reservation1.startDate|date('d.m.Y')]] bis [[reservation1.visibleEndDate|date('d.m.Y')]]. Damit Ihre Anreise schnell geht, können Sie schon jetzt online einchecken: Teilen Sie uns Ihre voraussichtliche Anreisezeit und die Angaben für den Meldeschein mit.</span></p>
 <p data-if="guest_checkin_url(reservation1)"><span style="font-family: arial, helvetica, sans-serif; font-size: 10pt;"><a href="[[ guest_checkin_url(reservation1) ]]">Jetzt online einchecken</a></span></p>
 <p><span style="font-family: arial, helvetica, sans-serif; font-size: 10pt;">Zur Sicherheit fragen wir vorher Ihr An- und Abreisedatum sowie Ihren Nachnamen ab.</span></p>
 <p><span style="font-family: arial, helvetica, sans-serif; font-size: 10pt;">Mit freundlichen Grüßen</span></p>
