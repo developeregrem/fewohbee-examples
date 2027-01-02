@@ -130,7 +130,7 @@
             <td>[[ entry.date|date('d.m.Y') ]]</td>
             <td>[[ entry.debitAccount ? entry.debitAccount.label : '–' ]]</td>
             <td>[[ entry.creditAccount ? entry.creditAccount.label : '–' ]]</td>
-            <td class="num">[[ entry.amountF ]] €</td>
+            <td class="num">[[ entry.amountF ]] [[ currency_symbol ]]</td>
             <td class="center">[[ entry.taxRate ? entry.taxRate.rate : '0.00' ]] %</td>
             <td>[[ entry.invoiceNumber ?: '–' ]]</td>
             <td>[[ (entry.remark ?: '–')|nl2br ]]</td>
