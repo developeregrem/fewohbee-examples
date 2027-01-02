@@ -33,12 +33,12 @@ table th,td {
 <tr data-repeat="invoice.appartments" data-repeat-as="appartment">
 <td style="border-bottom: 1px solid #DDDDDD;"><span style="font-size: 10pt; font-family: arial, helvetica, sans-serif;">[[appartment.description]] (Personen: [[appartment.persons]])</span><br /><span style="font-size: 10pt; font-family: arial, helvetica, sans-serif;">[[appartment.startDate|date('d.m.Y')]] - [[appartment.visibleEndDate|date('d.m.Y')]]</span></td>
 <td style="text-align: center; border-bottom: 1px solid #DDDDDD;">[[appartment.amount]]</td>
-<td style="text-align: right; border-bottom: 1px solid #DDDDDD;"><span style="font-size: 10pt; font-family: arial, helvetica, sans-serif;">[[appartment.priceFormated]] €</span></td>
+<td style="text-align: right; border-bottom: 1px solid #DDDDDD;"><span style="font-size: 10pt; font-family: arial, helvetica, sans-serif;">[[appartment.priceFormated]] [[currency_symbol]]</span></td>
 <td style="text-align: right; border-bottom: 1px solid #DDDDDD;">[[appartment.vat]]</td>
-<td style="text-align: right; border-bottom: 1px solid #DDDDDD;"><span style="font-size: 10pt; font-family: arial, helvetica, sans-serif;">[[appartment.totalPrice]] €</span></td>
+<td style="text-align: right; border-bottom: 1px solid #DDDDDD;"><span style="font-size: 10pt; font-family: arial, helvetica, sans-serif;">[[appartment.totalPrice]] [[currency_symbol]]</span></td>
 </tr>
 <tr>
-<td style="text-align: right;" colspan="5"><span style="font-size: 10pt; font-family: arial, helvetica, sans-serif;"><strong>[[appartmentTotal]]</strong><strong> €</strong></span></td>
+<td style="text-align: right;" colspan="5"><span style="font-size: 10pt; font-family: arial, helvetica, sans-serif;"><strong>[[appartmentTotal]]</strong><strong> [[currency_symbol]]</strong></span></td>
 </tr>
 </tbody>
 </table>
@@ -57,9 +57,9 @@ table th,td {
 <tr style="border-bottom: 1px solid #DDDDDD;" data-repeat="invoice.positions|filter(p => p.positionGroup == 'apartment_modifier')" data-repeat-as="position">
 <td style="border-bottom: 1px solid #DDDDDD;">[[position.description]]</td>
 <td style="border-bottom: 1px solid #dddddd; text-align: center;">[[position.amount]]</td>
-<td style="text-align: right; border-bottom: 1px solid #DDDDDD;"><span style="font-size: 10pt; font-family: arial, helvetica, sans-serif;">[[position.priceFormated]] €</span></td>
+<td style="text-align: right; border-bottom: 1px solid #DDDDDD;"><span style="font-size: 10pt; font-family: arial, helvetica, sans-serif;">[[position.priceFormated]] [[currency_symbol]]</span></td>
 <td style="text-align: right; border-bottom: 1px solid #DDDDDD;">[[position.vat]]</td>
-<td style="text-align: right; border-bottom: 1px solid #DDDDDD;"><span style="font-size: 10pt; font-family: arial, helvetica, sans-serif;">[[position.totalPrice]] €</span></td>
+<td style="text-align: right; border-bottom: 1px solid #DDDDDD;"><span style="font-size: 10pt; font-family: arial, helvetica, sans-serif;">[[position.totalPrice]] [[currency_symbol]]</span></td>
 </tr>
 </tbody>
 </table>
@@ -78,9 +78,9 @@ table th,td {
 <tr style="border-bottom: 1px solid #DDDDDD;" data-repeat="invoice.positions|filter(p => p.positionGroup == 'tourist_tax')" data-repeat-as="position">
 <td style="border-bottom: 1px solid #DDDDDD;">[[position.description]]</td>
 <td style="border-bottom: 1px solid #dddddd; text-align: center;">[[position.amount]]</td>
-<td style="text-align: right; border-bottom: 1px solid #DDDDDD;"><span style="font-size: 10pt; font-family: arial, helvetica, sans-serif;">[[position.priceFormated]] €</span></td>
+<td style="text-align: right; border-bottom: 1px solid #DDDDDD;"><span style="font-size: 10pt; font-family: arial, helvetica, sans-serif;">[[position.priceFormated]] [[currency_symbol]]</span></td>
 <td style="text-align: right; border-bottom: 1px solid #DDDDDD;">[[position.vat]]</td>
-<td style="text-align: right; border-bottom: 1px solid #DDDDDD;"><span style="font-size: 10pt; font-family: arial, helvetica, sans-serif;">[[position.totalPrice]] €</span></td>
+<td style="text-align: right; border-bottom: 1px solid #DDDDDD;"><span style="font-size: 10pt; font-family: arial, helvetica, sans-serif;">[[position.totalPrice]] [[currency_symbol]]</span></td>
 </tr>
 </tbody>
 </table>
@@ -99,9 +99,9 @@ table th,td {
 <tr style="border-bottom: 1px solid #DDDDDD;" data-repeat="invoice.positions|filter(p => p.positionGroup != 'tourist_tax' and p.positionGroup != 'apartment_modifier')" data-repeat-as="position">
 <td style="border-bottom: 1px solid #DDDDDD;">[[position.description]]</td>
 <td style="border-bottom: 1px solid #dddddd; text-align: center;">[[position.amount]]</td>
-<td style="text-align: right; border-bottom: 1px solid #DDDDDD;"><span style="font-size: 10pt; font-family: arial, helvetica, sans-serif;">[[position.priceFormated]] €</span></td>
+<td style="text-align: right; border-bottom: 1px solid #DDDDDD;"><span style="font-size: 10pt; font-family: arial, helvetica, sans-serif;">[[position.priceFormated]] [[currency_symbol]]</span></td>
 <td style="text-align: right; border-bottom: 1px solid #DDDDDD;">[[position.vat]]</td>
-<td style="text-align: right; border-bottom: 1px solid #DDDDDD;"><span style="font-size: 10pt; font-family: arial, helvetica, sans-serif;">[[position.totalPrice]] €</span></td>
+<td style="text-align: right; border-bottom: 1px solid #DDDDDD;"><span style="font-size: 10pt; font-family: arial, helvetica, sans-serif;">[[position.totalPrice]] [[currency_symbol]]</span></td>
 </tr>
 </tbody>
 </table>
@@ -114,13 +114,13 @@ table th,td {
 <tbody>
 <tr data-repeat="vats|filter((v, k) => k > 0)" data-repeat-key="key" data-repeat-as="value">
 <td style="text-align: right;">[[key]] %:</td>
-<td style="text-align: right;"> [[value.nettoFormated]] €</td>
+<td style="text-align: right;"> [[value.nettoFormated]] [[currency_symbol]]</td>
 </tr>
 </tbody>
 </table>
 <span style="font-size: 10pt; font-family: arial, helvetica, sans-serif;"><br /></span></td>
 <td style="width: 47.7411%; text-align: right; vertical-align: top;"><span style="font-size: 10pt; font-family: arial, helvetica, sans-serif;">Netto</span><br /><span style="font-size: 10pt; font-family: arial, helvetica, sans-serif;"><strong>Brutto</strong></span></td>
-<td style="width: 18.9255%; text-align: right; vertical-align: top;"><span style="font-size: 10pt; font-family: arial, helvetica, sans-serif;">[[nettoFormated]] €</span><br /><span style="font-size: 10pt; font-family: arial, helvetica, sans-serif;"><strong>[[bruttoFormated]] €</strong></span></td>
+<td style="width: 18.9255%; text-align: right; vertical-align: top;"><span style="font-size: 10pt; font-family: arial, helvetica, sans-serif;">[[nettoFormated]] [[currency_symbol]]</span><br /><span style="font-size: 10pt; font-family: arial, helvetica, sans-serif;"><strong>[[bruttoFormated]] [[currency_symbol]]</strong></span></td>
 </tr>
 </tbody>
 </table>
